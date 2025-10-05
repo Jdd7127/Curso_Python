@@ -3,7 +3,7 @@
 # Lo ideal es declara e inicializar siempre las variables.
 # -----------------------------------------------------------
 
-# Declaración de variable numérica entera:
+# Declaración de variable numérica entera: 
 n_edad = 47
 
 # Declaración de variable numérica de coma flotante:
@@ -36,7 +36,7 @@ print(True + 2)
 # Cuando se valida una condición , Python devuelve True o False:
 print(10 > 9)
 print(10 == 9)
-print(10 < 9)
+print(10 < 9, "\n")
 
 # Declaración múltiple
 # En una sola instrucción, estamos declarando tres variables: a, b y c, y asignándoles un valor concreto a cada una.
@@ -56,3 +56,10 @@ print(type(s_nombre))
 print(type(NUMEROPI))
 print(type(is_verdadero))
 print(type(is_casado))
+
+s_nombre_usuario = input("Intorduce tu nombre: ")
+
+print("Bienvenido", s_nombre_usuario)
+
+n_edad = int(input("Introduce tu edad: "))
+print(s_nombre_usuario.capitalize(), "el proximo año tendras: ", n_edad + 1, "años")
